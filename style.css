@@ -1,0 +1,66 @@
+body {
+    background-color: whitesmoke;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    align-items: center;
+    /* text-align: center; */
+    margin-left: 70px ;
+}
+
+.connav{
+    width: 95%;
+    height: 50px;
+    background-color: rgb(27, 15, 33);
+   
+}
+span{
+    color: rgb(49, 94, 218);
+}
+#logo{
+    color: white;
+
+}
+
+.nav {
+    display:flex;
+    justify-content:space-around;
+    /* align-items: center; */
+    padding-top: 10px;
+    
+}
+li {
+    
+    list-style-type: none;
+}
+
+a{
+    color: white;
+     text-decoration: none;
+}
+/* Hero section  */
+#hero {
+    width: 95%;
+    height: 250px;
+    background-color: rgb(183, 183, 237);
+  
+}
+
+.img{
+    
+    width: 300px;
+    height: 300px;
+    background-color: white;
+    
+}
+
+.hero{
+    line-height: 0.5;
+    padding: 30px;
+}
+#blue{
+     color: rgb(49, 94, 218);
+}
+#btn{
+    background-color: rgb(49, 94, 218) ;
+    color: white;
+}
